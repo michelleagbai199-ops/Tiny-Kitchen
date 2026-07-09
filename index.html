@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cozy Recipe Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1 id="page-title">My Tiny Kitchen</h1>
+    </header>
+
+    <div id="dashboard-page" class="dashboard-view">
+        
+        <div class="food-card" onclick="showRecipe('garlic-bread')">
+            <img src="https://i.pinimg.com/736x/f0/cd/29/f0cd29cdda574dbbcb5276324bd38083.jpg" alt="Garlic Bread">
+            <h2>Simple Garlic Bread</h2>
+        </div>
+
+        <div class="food-card" onclick="showRecipe('ice-cream')">
+            <img src="https://i.pinimg.com/736x/fd/06/12/fd0612b346d89103e0dd333086721500.jpg" alt="Ice Cream">
+            <h2>Simple Ice Cream</h2>
+        </div>
+
+        <div class="food-card" onclick="showRecipe('red-velvet')">
+            <img src="https://i.pinimg.com/736x/75/a1/ce/75a1cea70ee87d3e6551e4a2cddf38a8.jpg" alt="Red Velvet">
+            <h2>Red Velvet Cake</h2>
+        </div>
+
+        <div class="food-card" onclick="showRecipe('bbq-pizza')">
+            <img src="https://i.pinimg.com/1200x/c5/4a/5b/c54a5b46a550dd478bed628b4fb136e6.jpg" alt="BBQ Pizza">
+            <h2>Simple BBQ Pizza</h2>
+        </div>
+
+        <div class="food-card" onclick="showRecipe('fried-chicken')">
+            <img src="https://i.pinimg.com/736x/ad/33/66/ad3366f30ededf92e11f36874abd4fc8.jpg" alt="Fried Chicken">
+            <h2>Crispy Fried Chicken</h2>
+        </div>
+
+    </div>
+
+    <div id="recipe-page" class="recipe-view">
+        
+        <button class="back-btn" onclick="showDashboard()">← Back</button>
+        
+        <div class="recipe-top-row">
+            
+            <div class="recipe-main-img-box">
+                <img id="recipe-main-img" src="" alt="Food Image">
+            </div>
+
+            <div class="ingredients-box">
+                <img id="recipe-pixel-decor" class="decor-icon" src="" alt="Decor Accent">
+                <h3>Ingredients Needed</h3>
+                <ul id="recipe-ingredients-list"></ul>
+            </div>
+
+        </div>
+
+        <div class="steps-box">
+            <h3>How to Prepare</h3>
+            <ol id="recipe-steps-list"></ol>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
